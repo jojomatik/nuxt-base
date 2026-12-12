@@ -1099,10 +1099,10 @@
   resolved "https://registry.yarnpkg.com/@isaacs/string-locale-compare/-/string-locale-compare-1.1.0.tgz#291c227e93fd407a96ecd59879a35809120e432b"
   integrity sha512-SQ7Kzhh9+D+ZW9MA0zkYv3VXhIDNx+LzM6EJ+/65I3QY+enU6Itte7E5XX7EWrqLW2FN4n06GWzBnPoC3th2aQ==
 
-"@jojomatik/nuxt-bundle@2.0.4-beta.10":
-  version "2.0.4-beta.10"
-  resolved "https://registry.yarnpkg.com/@jojomatik/nuxt-bundle/-/nuxt-bundle-2.0.4-beta.10.tgz#bf46261f75bb765b66ad02e2a8772b71314913e1"
-  integrity sha512-APHNiAi7UG2pjKluT1qIthe9xialZSfG7Kzfy+m9totIS9pFtR/DcCUuwVlr4AeJf5wRSctul+kktN5aAlDLsQ==
+"@jojomatik/nuxt-bundle@2.0.4-beta.11":
+  version "2.0.4-beta.11"
+  resolved "https://registry.yarnpkg.com/@jojomatik/nuxt-bundle/-/nuxt-bundle-2.0.4-beta.11.tgz#8b159c24e7c3a5c101d790d1c80dc4a3f953654d"
+  integrity sha512-8sretwP9RzpiFkOV3lg0pLG5kwvyJPAlDeNrfnMrg+4u0qim4lod0LzGsc3pNaQr1D++wOf7v7piZc3gyxdu1w==
   dependencies:
     "@crystal-creations/crystal-components" "1.0.0"
     "@fontsource/roboto" "5.3.1"
@@ -1127,7 +1127,7 @@
     rollup "4.68.8"
     rollup-plugin-license "3.7.2"
     sass "1.108.2"
-    semantic-release "26.0.1"
+    semantic-release "26.0.2"
     sharp "0.35.5"
     storybook "10.6.8"
     typescript "6.0.3"
@@ -3243,10 +3243,10 @@
     lodash-es "^4.17.21"
     micromatch "^4.0.2"
 
-"@semantic-release/core@^1.0.0-beta.13":
-  version "1.0.0-beta.16"
-  resolved "https://registry.yarnpkg.com/@semantic-release/core/-/core-1.0.0-beta.16.tgz#923f97a7bc723e0a27bc8ac4afb3db64e701c30b"
-  integrity sha512-+mo2axYJZJ2ulnnX5FJIzyHyzK5zL+dRDUi5x4kZh0xFGG+U34yVrgCfC8vahGATJzfVPqOXPJNKZwL8nhbQkA==
+"@semantic-release/core@^1.0.0":
+  version "1.0.0"
+  resolved "https://registry.yarnpkg.com/@semantic-release/core/-/core-1.0.0.tgz#70d981f2ffeedfd633f51043c64018009176d674"
+  integrity sha512-tHXmIcTO62N3Xed8dcNCdyIpirDnZAR/Y0sFXFR4+sSdegv7Ma/+tFMip2YwZ0T40Ng1rQ9CR/5GpxbQZ3/cYg==
   dependencies:
     "@semantic-release/commit-analyzer" "^14.0.0-beta.4"
     "@semantic-release/error" "^4.0.0"
@@ -3259,7 +3259,7 @@
     get-stream "^6.0.0"
     git-log-parser "^1.2.0"
     hook-std "^4.0.0"
-    hosted-git-info "^9.0.0"
+    hosted-git-info "^10.0.0"
     import-from-esm "^2.0.0"
     lodash-es "^4.17.21"
     micromatch "^4.0.2"
@@ -6488,7 +6488,7 @@ hookified@^2.1.1:
   resolved "https://registry.yarnpkg.com/hookified/-/hookified-2.2.0.tgz#1d024ac1668973dd5bcc4a96ab9ccdb7639ef8d4"
   integrity sha512-p/LgFzRN5FeoD3DLS6bkUapeye6E4SI6yJs6KetENd18S+FBthqYq2amJUWpt5z0EQwwHemidjY5OqJGEKm5uA==
 
-hosted-git-info@^10.1.0, hosted-git-info@^10.1.1:
+hosted-git-info@^10.0.0, hosted-git-info@^10.1.0, hosted-git-info@^10.1.1:
   version "10.1.1"
   resolved "https://registry.yarnpkg.com/hosted-git-info/-/hosted-git-info-10.1.1.tgz#50d93ed3ab3b81002122814cd56d5595f550d32c"
   integrity sha512-DeOnSPAvOndYKfw075gt8yZzQ7S2hNztw34zBTfhIzLhmBTswIBg5/y+pqu/VD5cYWm5goAFTusDmUEmKZ0PEQ==
@@ -9673,13 +9673,13 @@ scule@^1.3.0:
   resolved "https://registry.yarnpkg.com/scule/-/scule-1.3.0.tgz#6efbd22fd0bb801bdcc585c89266a7d2daa8fbd3"
   integrity sha512-6FtHJEvt+pVMIB9IBY+IcCJ6Z5f1iQnytgyfKMhDKgmzYG+TeH/wx1y3l27rshSbLiSanrR9ffZDrEsmjlQF2g==
 
-semantic-release@26.0.1:
-  version "26.0.1"
-  resolved "https://registry.yarnpkg.com/semantic-release/-/semantic-release-26.0.1.tgz#82db4ff59119af64e90aa5bf1ff05a82277ec874"
-  integrity sha512-nVDjgiPeiYuHtq4sjiJJVnq9i7zyXMFNGFL8MU0GWQLE0EPq98fTogh5RzHPvqxltnezmQ8QfiYZ100DFXyPQw==
+semantic-release@26.0.2:
+  version "26.0.2"
+  resolved "https://registry.yarnpkg.com/semantic-release/-/semantic-release-26.0.2.tgz#c3dd6340bbc23339a3f4c3e96553cda4a4222759"
+  integrity sha512-bO+1TixcOQ9/iD1apIRYllvODLyJxAWibKdoSAj2lr5Y3FNvb221R5UQMcy2RrQXuoj+ETNn0/rsQqsU9t9DLw==
   dependencies:
     "@semantic-release/commit-analyzer" "^14.0.0-beta.4"
-    "@semantic-release/core" "^1.0.0-beta.13"
+    "@semantic-release/core" "^1.0.0"
     "@semantic-release/github" "^12.0.0"
     "@semantic-release/npm" "^14.0.0-beta.2"
     "@semantic-release/release-notes-generator" "^15.0.0-beta.3"
