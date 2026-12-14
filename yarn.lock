@@ -1099,10 +1099,10 @@
   resolved "https://registry.yarnpkg.com/@isaacs/string-locale-compare/-/string-locale-compare-1.1.0.tgz#291c227e93fd407a96ecd59879a35809120e432b"
   integrity sha512-SQ7Kzhh9+D+ZW9MA0zkYv3VXhIDNx+LzM6EJ+/65I3QY+enU6Itte7E5XX7EWrqLW2FN4n06GWzBnPoC3th2aQ==
 
-"@jojomatik/nuxt-bundle@2.0.4-beta.15":
-  version "2.0.4-beta.15"
-  resolved "https://registry.yarnpkg.com/@jojomatik/nuxt-bundle/-/nuxt-bundle-2.0.4-beta.15.tgz#9dcefc9fb238ae5db7c469f9f4ec9c5c4b55f4e6"
-  integrity sha512-JGjQi+iyVqeaNhfEDhQ5osDVJEcCHLh84/Js8Q/YvPvPY+/Rj6hyfpxCm4L+liGsfKSsbm/0aZerfyXzRktbDQ==
+"@jojomatik/nuxt-bundle@2.0.4-beta.16":
+  version "2.0.4-beta.16"
+  resolved "https://registry.yarnpkg.com/@jojomatik/nuxt-bundle/-/nuxt-bundle-2.0.4-beta.16.tgz#980bb7afc23ae46bd19bd0466b3a712932cb4965"
+  integrity sha512-16UzMAU64ighGVu7HYiFv0U1kuCHXBTYURTDSnsVmbNaU3dQo1YeWTO6yy/G57iKMvkAt4KIo4Afp/Y3NmJP6g==
   dependencies:
     "@crystal-creations/crystal-components" "1.0.0"
     "@fontsource/roboto" "5.3.1"
@@ -1117,7 +1117,7 @@
     "@storybook/addon-docs" "10.6.8"
     "@storybook/addon-links" "10.6.8"
     "@types/node" "26.6.12"
-    chromatic "18.19.0"
+    chromatic "18.19.1"
     conventional-changelog-conventionalcommits "10.4.1"
     eslint-config-prettier "10.1.8"
     eslint-plugin-prettier "5.5.7"
@@ -1133,7 +1133,7 @@
     typescript "6.0.3"
     vue-router "5.7.0"
     vuetify "3.13.8"
-    vuetify-nuxt-module "1.0.0-rc.7"
+    vuetify-nuxt-module "1.0.0-rc.8"
 
 "@jridgewell/gen-mapping@^0.3.12", "@jridgewell/gen-mapping@^0.3.5":
   version "0.3.13"
@@ -5009,10 +5009,10 @@ chownr@^3.0.0:
   resolved "https://registry.yarnpkg.com/chownr/-/chownr-3.0.0.tgz#9855e64ecd240a9cc4267ce8a4aa5d24a1da15e4"
   integrity sha512-+IxzY9BZOQd/XuYPRmrvEVjF/nqj5kgT4kEq7VofrDoM1MxoRjEWkrCC3EtLi59TVawxTAn+orJwFQcrqEN1+g==
 
-chromatic@18.19.0:
-  version "18.19.0"
-  resolved "https://registry.yarnpkg.com/chromatic/-/chromatic-18.19.0.tgz#2762f8b04197064ee360bbd64ead218d146f827a"
-  integrity sha512-8RfG0JYfddItqosofPxm4jdTk6qRRfxiFOyyzsMNMrifU5dQRp75uVPCdiIRLBe1scfmO6UgBa/I7BvFnHCOiQ==
+chromatic@18.19.1:
+  version "18.19.1"
+  resolved "https://registry.yarnpkg.com/chromatic/-/chromatic-18.19.1.tgz#ad803be6da9c87a412002923f36a2736c316f853"
+  integrity sha512-ejQXqLqce09Wb1SagdT9/lKKD1nntX2g6Y8ZonBl9y8RftjOTgP22lYmQLHJU0dYssGLWt+PjymlQIM4khAIqw==
   dependencies:
     semver "^7.3.5"
 
@@ -11336,10 +11336,10 @@ vue@^3.5.44, vue@~3.5.34:
     "@vue/server-renderer" "3.5.46"
     "@vue/shared" "3.5.46"
 
-vuetify-nuxt-module@1.0.0-rc.7:
-  version "1.0.0-rc.7"
-  resolved "https://registry.yarnpkg.com/vuetify-nuxt-module/-/vuetify-nuxt-module-1.0.0-rc.7.tgz#8060a6a6a31faabff74a7f18ae32442c9ebd21b1"
-  integrity sha512-MZFGmCiEOq1x9iZyqLTZqb+3XjihHFvgbDLwL2lHpGMhTGZgaKtG5SFv/ytcULMm1Ch8wh+0lYlJ1qZ28E0syQ==
+vuetify-nuxt-module@1.0.0-rc.8:
+  version "1.0.0-rc.8"
+  resolved "https://registry.yarnpkg.com/vuetify-nuxt-module/-/vuetify-nuxt-module-1.0.0-rc.8.tgz#5fdd1acecb2cfad24e5c44e1cbcad1a3b397579d"
+  integrity sha512-3jlVAKIilEzxsJUnvef0u6q+rgECD1IZQnzL2iTkArPCYTPIE4GWlCfgAklYvbJHxg9E7ktUXJFASrpoWIRSpQ==
   dependencies:
     "@nuxt/kit" "^4.5.2"
     "@vuetify/loader-shared" "^2.1.2"
