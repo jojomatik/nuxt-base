@@ -1046,10 +1046,10 @@
   resolved "https://registry.yarnpkg.com/@isaacs/string-locale-compare/-/string-locale-compare-1.1.0.tgz#291c227e93fd407a96ecd59879a35809120e432b"
   integrity sha512-SQ7Kzhh9+D+ZW9MA0zkYv3VXhIDNx+LzM6EJ+/65I3QY+enU6Itte7E5XX7EWrqLW2FN4n06GWzBnPoC3th2aQ==
 
-"@jojomatik/nuxt-bundle@2.0.4-beta.20":
-  version "2.0.4-beta.20"
-  resolved "https://registry.yarnpkg.com/@jojomatik/nuxt-bundle/-/nuxt-bundle-2.0.4-beta.20.tgz#f09f9b2f2d067839de35afee49f47599bff57ce2"
-  integrity sha512-yNgozkakZaStxPQMnmd/uqwARnS9Vfc0vrjYqrEILpMOGyxAgjTokOl+DZxpVtUFjD+ie6UJqMuJTHPufjvkUA==
+"@jojomatik/nuxt-bundle@2.0.4":
+  version "2.0.4"
+  resolved "https://registry.yarnpkg.com/@jojomatik/nuxt-bundle/-/nuxt-bundle-2.0.4.tgz#3f8286229aeb1ef12ebfc4ec08796819e49af1cb"
+  integrity sha512-cPb7H7Uf5VVZ7ddCJWVE6T5RcmzLs/d0UYGhXGYzOSEOk7Li0IoiN4NkwgtQm8okgB8Yn6srZwX4rJ0ywKhuXg==
   dependencies:
     "@crystal-creations/crystal-components" "1.0.0"
     "@fontsource/roboto" "5.3.1"
@@ -1057,7 +1057,7 @@
     "@nuxt/eslint" "1.17.0"
     "@nuxt/image" "2.2.1"
     "@nuxtjs/i18n" "10.8.0"
-    "@nuxtjs/seo" "6.1.0"
+    "@nuxtjs/seo" "6.2.0"
     "@nuxtjs/storybook" "11.0.0"
     "@semantic-release/exec" "7.1.0"
     "@semantic-release/git" "11.0.1"
@@ -1834,7 +1834,7 @@
     vue-i18n "^11.4.25"
     vue-router "^5.5.1"
 
-"@nuxtjs/robots@^7.1.0", "@nuxtjs/robots@^7.2.0":
+"@nuxtjs/robots@^7.2.0", "@nuxtjs/robots@^7.2.1":
   version "7.3.0"
   resolved "https://registry.yarnpkg.com/@nuxtjs/robots/-/robots-7.3.0.tgz#87b10100cf152a281a5a83f3ac4fc94eb02de516"
   integrity sha512-BUCCyKB90H9oWeS3Iuap2Ak8NvfT5T4dNHFOwrZ3hBpAuU5umd4spmaZYKrxkDJwljUK5ADhgrQFSiVsAJ72Kg==
@@ -1848,25 +1848,25 @@
     nuxtseo-shared "^6.0.4"
     ufo "^1.6.4"
 
-"@nuxtjs/seo@6.1.0":
-  version "6.1.0"
-  resolved "https://registry.yarnpkg.com/@nuxtjs/seo/-/seo-6.1.0.tgz#7b8b3109b4bcbb14326d6a8b63f3a7a6550b81d1"
-  integrity sha512-nQ2Z8PTdU33d1n3EpSSBp0Dg8S4xO9o4dq1hRzhqY5DA9Q/xIcsxkMZJCnQ4aFwINDoQdiMQAtpWX4WLmNigsA==
+"@nuxtjs/seo@6.2.0":
+  version "6.2.0"
+  resolved "https://registry.yarnpkg.com/@nuxtjs/seo/-/seo-6.2.0.tgz#948a6461bb0770b8f0b41cd2d903582637ee9906"
+  integrity sha512-ou0dd2aRKK34ncggOXjOKJNcHWCIdQIUs5sPtGWjMEI2v25ssVON0Ju/EhLxKuPfLTajiLb4Hcy4DTUKwGKglA==
   dependencies:
     "@nuxt/kit" "^4.6.1"
-    "@nuxtjs/robots" "^7.1.0"
-    "@nuxtjs/sitemap" "^9.2.0"
-    nuxt-ai-ready "^3.6.1"
-    nuxt-link-checker "^6.0.2"
-    nuxt-og-image "^7.1.1"
-    nuxt-schema-org "^7.1.1"
-    nuxt-seo-utils "^9.1.0"
-    nuxt-site-config "^5.0.4"
-    nuxt-skew-protection "^2.0.6"
-    nuxtseo-shared "^6.0.5"
+    "@nuxtjs/robots" "^7.2.1"
+    "@nuxtjs/sitemap" "^9.4.0"
+    nuxt-ai-ready "^3.7.0"
+    nuxt-link-checker "^6.1.0"
+    nuxt-og-image "^7.4.0"
+    nuxt-schema-org "^7.2.0"
+    nuxt-seo-utils "^9.2.0"
+    nuxt-site-config "^5.2.0"
+    nuxt-skew-protection "^2.1.0"
+    nuxtseo-shared "^6.0.7"
     semver "^7.8.5"
 
-"@nuxtjs/sitemap@^9.2.0", "@nuxtjs/sitemap@^9.3.0":
+"@nuxtjs/sitemap@^9.3.0", "@nuxtjs/sitemap@^9.4.0":
   version "9.4.0"
   resolved "https://registry.yarnpkg.com/@nuxtjs/sitemap/-/sitemap-9.4.0.tgz#320bc1060d59a7518cedfc506d2ae9b7774d13f4"
   integrity sha512-S6oO/S0888EsyrxfNdYswx66sXkJmMcT1Y0segjdX6dvbl5EUdoTlWleJnecYg4cLLPCMJ+Urx98yvQAQFESQA==
@@ -7672,7 +7672,7 @@ nth-check@^2.1.1:
   dependencies:
     boolbase "^1.0.0"
 
-nuxt-ai-ready@^3.6.1:
+nuxt-ai-ready@^3.7.0:
   version "3.7.0"
   resolved "https://registry.yarnpkg.com/nuxt-ai-ready/-/nuxt-ai-ready-3.7.0.tgz#7ffee89b6e9131fc7f77e3916867a8b702421959"
   integrity sha512-6woIDfmuFRtSyb+ghK3bkGC9qCkYDrTsi87FYUzYYKdiMc0r36aMyFmQtwujZt3omECPhj4k7mjmOYXBtvaSlQ==
@@ -7695,7 +7695,7 @@ nuxt-ai-ready@^3.6.1:
     ufo "^1.6.4"
     yaml "^2.9.1"
 
-nuxt-link-checker@^6.0.2:
+nuxt-link-checker@^6.1.0:
   version "6.1.0"
   resolved "https://registry.yarnpkg.com/nuxt-link-checker/-/nuxt-link-checker-6.1.0.tgz#113e5d4f8484c3bfac6642e505e762498a391dd7"
   integrity sha512-UOsi7DAQEXNQ4Hom4enpIKZHil3XYlEOarQqLZtEW8EXRj/TWKp39n3CUT6f8SdaNuwLF7w6ZSLzocjpN/P2gA==
@@ -7717,7 +7717,7 @@ nuxt-link-checker@^6.0.2:
     ultrahtml "^1.7.0"
     unstorage "^1.17.6"
 
-nuxt-og-image@^7.1.1:
+nuxt-og-image@^7.4.0:
   version "7.4.0"
   resolved "https://registry.yarnpkg.com/nuxt-og-image/-/nuxt-og-image-7.4.0.tgz#d3d18b028e22608eaead727da31026959f0684f8"
   integrity sha512-/uLAOf67OniZbFK6EeD54r9fyFFkwxDqLvQyQ6w1aLBGjYLdo35t0fzQoz92bN8QASAPrDfLdsVeWYtfGwIugA==
@@ -7752,7 +7752,7 @@ nuxt-og-image@^7.1.1:
     ultrahtml "^1.7.0"
     unplugin "^3.4.0"
 
-nuxt-schema-org@^7.1.1:
+nuxt-schema-org@^7.2.0:
   version "7.2.0"
   resolved "https://registry.yarnpkg.com/nuxt-schema-org/-/nuxt-schema-org-7.2.0.tgz#97c87b1a5745e84b4c291767b4d1b8f1e78c23d0"
   integrity sha512-yih+tVnkoPzvbwiChbaYc0C5EcAPRkwxJKwGrMIieVLLnzGF/TunrVD8iwtiHwC52UZnwfz2bYAUK3Xt9ftOYA==
@@ -7763,7 +7763,7 @@ nuxt-schema-org@^7.1.1:
     nuxtseo-shared "^6.0.4"
     ufo "^1.6.4"
 
-nuxt-seo-utils@^9.1.0:
+nuxt-seo-utils@^9.2.0:
   version "9.2.0"
   resolved "https://registry.yarnpkg.com/nuxt-seo-utils/-/nuxt-seo-utils-9.2.0.tgz#262c7bfbbbf3c6a58be34d6addc55c91dfba2ae0"
   integrity sha512-IQThY38lBHZBFxbysv5wdyWpTnI6rsaUfSAqqSHJvq9Nzu8UXts+3sJMApAKkIpMBvBdtaj3XAbR5kmoDJLtVA==
@@ -7790,7 +7790,7 @@ nuxt-site-config-kit@5.2.0:
     site-config-stack "5.2.0"
     ufo "^1.6.4"
 
-nuxt-site-config@^5.0.4, nuxt-site-config@^5.1.0, nuxt-site-config@^5.1.1:
+nuxt-site-config@^5.0.4, nuxt-site-config@^5.1.0, nuxt-site-config@^5.1.1, nuxt-site-config@^5.2.0:
   version "5.2.0"
   resolved "https://registry.yarnpkg.com/nuxt-site-config/-/nuxt-site-config-5.2.0.tgz#d0cf128e068b56df6b60310bed8bb1ad15715ebe"
   integrity sha512-7Sb+VYwC+sfP5NNZqbObJ0Vs7WXMIC/ipDxFd75MSaST+St1ru/u1Eb+46lrE0lnI6ik7XD7/nMo19jN0c+9uQ==
@@ -7804,7 +7804,7 @@ nuxt-site-config@^5.0.4, nuxt-site-config@^5.1.0, nuxt-site-config@^5.1.1:
     site-config-stack "5.2.0"
     ufo "^1.6.4"
 
-nuxt-skew-protection@^2.0.6:
+nuxt-skew-protection@^2.1.0:
   version "2.1.0"
   resolved "https://registry.yarnpkg.com/nuxt-skew-protection/-/nuxt-skew-protection-2.1.0.tgz#3d950fcb5f288ec5f8a4d8e79b20a6bbcd1803a8"
   integrity sha512-d4mi7iyj6LqL0aDAXZzdjQtoD/nuvVDRoGoyLDASaYskgmgtEbrjoutEyp9RSKNnJ50tL1ApDPR5DMq/W1Ajlg==
@@ -7888,7 +7888,7 @@ nuxt@4.7.1:
     vue-component-type-helpers "^3.3.14"
     vue-router "^5.5.3"
 
-nuxtseo-shared@^6.0.3, nuxtseo-shared@^6.0.4, nuxtseo-shared@^6.0.5, nuxtseo-shared@^6.0.6:
+nuxtseo-shared@^6.0.3, nuxtseo-shared@^6.0.4, nuxtseo-shared@^6.0.5, nuxtseo-shared@^6.0.6, nuxtseo-shared@^6.0.7:
   version "6.0.7"
   resolved "https://registry.yarnpkg.com/nuxtseo-shared/-/nuxtseo-shared-6.0.7.tgz#b93d1b4b5c545548481a222a0fce138dae45347c"
   integrity sha512-DaKDsXtfom9+eMjl2F7Bie7gOprmarqvwbmnongfAkNWj2X7ffTI1FEvuQbj5UqNPcLRQy0O8CK7j6DksK1NKg==
