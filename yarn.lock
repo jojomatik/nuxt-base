@@ -10238,21 +10238,7 @@ vite-plugin-checker@^1.1.0:
     picomatch "^4.0.4"
     tinyexec "^1.2.4"
 
-vite@8.4.2:
-  version "8.4.2"
-  resolved "https://registry.yarnpkg.com/vite/-/vite-8.4.2.tgz#8ef4081dba81f807dd3cba387f65cb9b802b4fb3"
-  integrity sha512-d4dCHvfwICKgIMhjM/z7jeDck0b8i/Wx+gXXKNPeJ/kWiwssd8b0euHVSV1AXPJfnT/WcTIaxsueWBemexUpzw==
-  dependencies:
-    lightningcss "^1.33.0"
-    picomatch "^4.0.7"
-    postcss "^8.5.34"
-    rolldown "~1.4.0"
-    tinyglobby "^0.2.17"
-  optionalDependencies:
-    fsevents "~2.3.3"
-    napi-windows-process-start-time "^0.1.0"
-
-vite@^8.0.0, vite@^8.4.0:
+vite@8.4.3, vite@^8.0.0, vite@^8.4.0:
   version "8.4.3"
   resolved "https://registry.yarnpkg.com/vite/-/vite-8.4.3.tgz#a94ea77aa08ae03a5000ec46a2c1e131edf41fcc"
   integrity sha512-mnTcDbQ162pSk9n/6RODI/jK0pz5CbqL23sIqwq6QUB3yseRLQZQX0lzrKP73vccwiE0aKCcI/WDQVX2dlp2Yg==
