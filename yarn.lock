@@ -1046,10 +1046,10 @@
   resolved "https://registry.yarnpkg.com/@isaacs/string-locale-compare/-/string-locale-compare-1.1.0.tgz#291c227e93fd407a96ecd59879a35809120e432b"
   integrity sha512-SQ7Kzhh9+D+ZW9MA0zkYv3VXhIDNx+LzM6EJ+/65I3QY+enU6Itte7E5XX7EWrqLW2FN4n06GWzBnPoC3th2aQ==
 
-"@jojomatik/nuxt-bundle@2.0.4":
-  version "2.0.4"
-  resolved "https://registry.yarnpkg.com/@jojomatik/nuxt-bundle/-/nuxt-bundle-2.0.4.tgz#3f8286229aeb1ef12ebfc4ec08796819e49af1cb"
-  integrity sha512-cPb7H7Uf5VVZ7ddCJWVE6T5RcmzLs/d0UYGhXGYzOSEOk7Li0IoiN4NkwgtQm8okgB8Yn6srZwX4rJ0ywKhuXg==
+"@jojomatik/nuxt-bundle@2.0.5-beta.1":
+  version "2.0.5-beta.1"
+  resolved "https://registry.yarnpkg.com/@jojomatik/nuxt-bundle/-/nuxt-bundle-2.0.5-beta.1.tgz#3a2494787646c5548b7c32ce9910265b6c704ee9"
+  integrity sha512-DRh+vgfB1F3hJqN3Fl3xcOea5aLnDH7/uME42R6UAyoaNJZ59nsWbYGyBmVShBENkPsvHy8sIAC6z+QZtuLeEQ==
   dependencies:
     "@crystal-creations/crystal-components" "1.0.0"
     "@fontsource/roboto" "5.3.1"
@@ -1080,7 +1080,7 @@
     typescript "6.0.3"
     vue-router "5.7.1"
     vuetify "3.13.8"
-    vuetify-nuxt-module "1.0.0-rc.8"
+    vuetify-nuxt-module "1.0.0-rc.9"
 
 "@jridgewell/gen-mapping@^0.3.12", "@jridgewell/gen-mapping@^0.3.5":
   version "0.3.13"
@@ -3991,7 +3991,7 @@
   dependencies:
     upath "^2.0.1"
 
-"@vuetify/unplugin-styles@^1.0.0-rc.1":
+"@vuetify/unplugin-styles@^1.0.0-rc.2":
   version "1.0.0-rc.2"
   resolved "https://registry.yarnpkg.com/@vuetify/unplugin-styles/-/unplugin-styles-1.0.0-rc.2.tgz#912ef4244bf2af4282997da067dad681aeeca3ba"
   integrity sha512-dlJw4pcEQWxd4WPzumUte+cZ8Ubzgp43KkXiDn6F81JdOGzkfZYE1mztUf6S1HfwEfFX9BOhkdMPjdwYSfhgVw==
@@ -10403,14 +10403,14 @@ vue@3.5.47, vue@^3.5.46, vue@~3.5.34:
     "@vue/server-renderer" "3.5.47"
     "@vue/shared" "3.5.47"
 
-vuetify-nuxt-module@1.0.0-rc.8:
-  version "1.0.0-rc.8"
-  resolved "https://registry.yarnpkg.com/vuetify-nuxt-module/-/vuetify-nuxt-module-1.0.0-rc.8.tgz#5fdd1acecb2cfad24e5c44e1cbcad1a3b397579d"
-  integrity sha512-3jlVAKIilEzxsJUnvef0u6q+rgECD1IZQnzL2iTkArPCYTPIE4GWlCfgAklYvbJHxg9E7ktUXJFASrpoWIRSpQ==
+vuetify-nuxt-module@1.0.0-rc.9:
+  version "1.0.0-rc.9"
+  resolved "https://registry.yarnpkg.com/vuetify-nuxt-module/-/vuetify-nuxt-module-1.0.0-rc.9.tgz#3961ea12e9f650b933b7636b3a6f2e0d970d69dd"
+  integrity sha512-5m7Hw2Sg1ttiT9BZOh1euJz5V2R7H/eP0cKhprnGRJ8DgicudCtH3mzGTXv7gOdaMupSYlp6xkbKKvKKhYIoBA==
   dependencies:
     "@nuxt/kit" "^4.5.2"
     "@vuetify/loader-shared" "^2.1.2"
-    "@vuetify/unplugin-styles" "^1.0.0-rc.1"
+    "@vuetify/unplugin-styles" "^1.0.0-rc.2"
     defu "^6.1.7"
     local-pkg "^1.2.1"
     pathe "^2.0.3"
