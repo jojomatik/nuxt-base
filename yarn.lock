@@ -1046,10 +1046,10 @@
   resolved "https://registry.yarnpkg.com/@isaacs/string-locale-compare/-/string-locale-compare-1.1.0.tgz#291c227e93fd407a96ecd59879a35809120e432b"
   integrity sha512-SQ7Kzhh9+D+ZW9MA0zkYv3VXhIDNx+LzM6EJ+/65I3QY+enU6Itte7E5XX7EWrqLW2FN4n06GWzBnPoC3th2aQ==
 
-"@jojomatik/nuxt-bundle@2.0.5-beta.1":
-  version "2.0.5-beta.1"
-  resolved "https://registry.yarnpkg.com/@jojomatik/nuxt-bundle/-/nuxt-bundle-2.0.5-beta.1.tgz#3a2494787646c5548b7c32ce9910265b6c704ee9"
-  integrity sha512-DRh+vgfB1F3hJqN3Fl3xcOea5aLnDH7/uME42R6UAyoaNJZ59nsWbYGyBmVShBENkPsvHy8sIAC6z+QZtuLeEQ==
+"@jojomatik/nuxt-bundle@2.0.5-beta.2":
+  version "2.0.5-beta.2"
+  resolved "https://registry.yarnpkg.com/@jojomatik/nuxt-bundle/-/nuxt-bundle-2.0.5-beta.2.tgz#843b90a05ed3d99d63e203012576d69b1e55d5ff"
+  integrity sha512-iw06bVEQ0Og5qKTsxnI9ljrqxHzWgJgOeFuyjnb5UEl9m0yeWKavYKzA2NnYmnbVT17LVwMwxB8DV7k+0p1hRw==
   dependencies:
     "@crystal-creations/crystal-components" "1.0.0"
     "@fontsource/roboto" "5.3.1"
@@ -1058,7 +1058,7 @@
     "@nuxt/image" "2.2.1"
     "@nuxtjs/i18n" "10.8.0"
     "@nuxtjs/seo" "6.2.0"
-    "@nuxtjs/storybook" "11.0.0"
+    "@nuxtjs/storybook" "11.0.1"
     "@semantic-release/exec" "7.1.0"
     "@semantic-release/git" "11.0.1"
     "@storybook/addon-docs" "11.0.5"
@@ -1884,18 +1884,20 @@
     ufo "^1.6.4"
     ultrahtml "^1.7.0"
 
-"@nuxtjs/storybook@11.0.0":
-  version "11.0.0"
-  resolved "https://registry.yarnpkg.com/@nuxtjs/storybook/-/storybook-11.0.0.tgz#86203215ade1fa6101880f9676753898660e9c19"
-  integrity sha512-MsMpaEUFpf/fw7j2gcgxLvN+v4tpPUHDijxZ7jlS7qaaONxxGBgvi715JkSb6sQUuX65cyvI3RvUg3NBdhfC7g==
+"@nuxtjs/storybook@11.0.1":
+  version "11.0.1"
+  resolved "https://registry.yarnpkg.com/@nuxtjs/storybook/-/storybook-11.0.1.tgz#5b6fe09dcf2bef417371d155bce145e17c19c8fb"
+  integrity sha512-sC3xyyv+CZm3i4WUaAQsvmoifDjceAiA/pj9V0ILVpJ5uW5kLavGLveeWFku1tYECKpbym8t0eIT3GVxtT9GTw==
   dependencies:
     "@nuxt/devtools-kit" "^4.0.0"
     "@nuxt/kit" "^4.0.0 || ^5.0.0"
-    "@storybook-vue/nuxt" "11.0.0"
-    "@storybook/vite-plugin" "^0.3.0"
+    "@storybook-vue/nuxt" "11.0.1"
+    "@storybook/vite-plugin" "^0.4.2"
     consola "^3.4.2"
     defu "^6.1.4"
     pathe "^2.0.3"
+    pkg-types "^2.4.0"
+    semver "^7.8.6"
     ufo "^1.6.1"
 
 "@octokit/auth-token@^6.0.0":
@@ -3376,10 +3378,10 @@
   resolved "https://registry.yarnpkg.com/@speed-highlight/core/-/core-1.2.24.tgz#e70acdec4f12420f6ec642ce987150622529bd67"
   integrity sha512-qeW2e1l78afw8VhRPfPQ1Gjj+KU5XFQ/OFV5ti6eTa9bruO7mJyZtA4vw0ofqmA3tKCkROE9xLk3VZoeRc98nw==
 
-"@storybook-vue/nuxt@11.0.0":
-  version "11.0.0"
-  resolved "https://registry.yarnpkg.com/@storybook-vue/nuxt/-/nuxt-11.0.0.tgz#78b505894add82f42d9abcdce9e5f0b23ec4f478"
-  integrity sha512-dPwGTFrlGqfpI3vtwlngd6pooY/KMkxrDGoibpkqJP+9fC4t3n/fK2ttuWy9s++f/fs6horZcfn6bRnNwV/J0Q==
+"@storybook-vue/nuxt@11.0.1":
+  version "11.0.1"
+  resolved "https://registry.yarnpkg.com/@storybook-vue/nuxt/-/nuxt-11.0.1.tgz#d206561ff4b5eaa4146846fc395315b83d436350"
+  integrity sha512-wm5KbZCOxpVGCHf09EXumfm6bBGKh1gdPAQjxr9Zq6ad2XnCmiFATIQ2cmpIKM/CSw3lgV7Ts2xDeIdpLJaP/g==
   dependencies:
     "@nuxt/kit" "^4.0.0 || ^5.0.0"
     "@rollup/plugin-replace" "^6.0.3"
@@ -3430,10 +3432,10 @@
   resolved "https://registry.yarnpkg.com/@storybook/icons/-/icons-2.2.0.tgz#a65e846a7af18f6b4d6d2b43aa9e14f3dbb990cc"
   integrity sha512-FpUB/xizIrV1ILhCIYFo+TtQNN9YEoLjfcnAW0JtOXL+BcM2aisSysI0B54JMWDnljriXySBHgN6ps4s9lb75A==
 
-"@storybook/vite-plugin@^0.3.0":
-  version "0.3.0"
-  resolved "https://registry.yarnpkg.com/@storybook/vite-plugin/-/vite-plugin-0.3.0.tgz#d7cb834bf4600ebd96fac4c419e3726935dde096"
-  integrity sha512-1FBGPnf9vLH+vg8tZgN5VdZEsJUJ9j6ei+3uzqAHt6kcayRcx05xJkybUV2oWvGxttDBKMyFR/IRyF/k8l84Fg==
+"@storybook/vite-plugin@^0.4.2":
+  version "0.4.2"
+  resolved "https://registry.yarnpkg.com/@storybook/vite-plugin/-/vite-plugin-0.4.2.tgz#fb6cb7cde9a4bf0c8a270bf0b2c808401c54c3f0"
+  integrity sha512-Kcyq6K4jHoxEG4mAOCp2Z6YDUgccBAobM+iIv5D8ZgcgVCIlpAbzlNI3HcboZO9KIt00gZ7T9LtZHIuUJm98Lg==
   dependencies:
     pathe "^1.1.2"
     polka "^1.0.0-next.28"
