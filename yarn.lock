@@ -1046,10 +1046,10 @@
   resolved "https://registry.yarnpkg.com/@isaacs/string-locale-compare/-/string-locale-compare-1.1.0.tgz#291c227e93fd407a96ecd59879a35809120e432b"
   integrity sha512-SQ7Kzhh9+D+ZW9MA0zkYv3VXhIDNx+LzM6EJ+/65I3QY+enU6Itte7E5XX7EWrqLW2FN4n06GWzBnPoC3th2aQ==
 
-"@jojomatik/nuxt-bundle@2.0.5-beta.3":
-  version "2.0.5-beta.3"
-  resolved "https://registry.yarnpkg.com/@jojomatik/nuxt-bundle/-/nuxt-bundle-2.0.5-beta.3.tgz#e25f2bf53419e0fe7f75dd6ae504c34ecb7e70bc"
-  integrity sha512-dw+gr0GsobPr2K3dIoLzI2bBiCtV+IvQvh/hgorDOAhGXllGk+qJaQwDkbgROFacCuI3brQ7CS5Q5sMHuxMAvg==
+"@jojomatik/nuxt-bundle@2.0.5-beta.4":
+  version "2.0.5-beta.4"
+  resolved "https://registry.yarnpkg.com/@jojomatik/nuxt-bundle/-/nuxt-bundle-2.0.5-beta.4.tgz#ac8b50530ed75815aeae7b8b1c3f9feec4c6d239"
+  integrity sha512-Br3edZpqYQjgTOBW+JylnZzdSoF1053Y5hYzDXzHfadqxHwZLfyo4fQpHJ5MGwhOHcq2n+1aWcl3eVe4sikQ7A==
   dependencies:
     "@crystal-creations/crystal-components" "1.0.0"
     "@fontsource/roboto" "5.3.1"
@@ -1061,14 +1061,14 @@
     "@nuxtjs/storybook" "11.0.1"
     "@semantic-release/exec" "7.1.0"
     "@semantic-release/git" "11.0.1"
-    "@storybook/addon-docs" "11.0.5"
-    "@storybook/addon-links" "11.0.5"
+    "@storybook/addon-docs" "11.0.6"
+    "@storybook/addon-links" "11.0.6"
     "@types/node" "26.6.12"
     chromatic "18.19.1"
     conventional-changelog-conventionalcommits "10.4.1"
     eslint-config-prettier "10.2.0"
     eslint-plugin-prettier "5.5.7"
-    eslint-plugin-storybook "11.0.5"
+    eslint-plugin-storybook "11.0.6"
     eslint-plugin-vue "10.13.0"
     prettier "3.10.2"
     rollup "4.71.0"
@@ -1076,7 +1076,7 @@
     sass "1.109.0"
     semantic-release "26.0.2"
     sharp "0.35.6"
-    storybook "11.0.5"
+    storybook "11.0.6"
     typescript "6.0.3"
     vue-router "5.7.1"
     vuetify "3.13.8"
@@ -3271,10 +3271,10 @@
     unplugin "^3.4.0"
     vue-router "^5.0.0"
 
-"@storybook/addon-docs@11.0.5":
-  version "11.0.5"
-  resolved "https://registry.yarnpkg.com/@storybook/addon-docs/-/addon-docs-11.0.5.tgz#e193a68ca784d65a4608bd7f651e50a697a5b7b3"
-  integrity sha512-MANvB0OXJ2sqKGcdX9nDe9Q1rmjSrhg+iQAysaydPDSiKQrs0M0u6xS5hdwcgzBHZcmomlqy+EtrfC4riGKvZw==
+"@storybook/addon-docs@11.0.6":
+  version "11.0.6"
+  resolved "https://registry.yarnpkg.com/@storybook/addon-docs/-/addon-docs-11.0.6.tgz#c6f391f87f1ac30d148faecab9268f6696e998e2"
+  integrity sha512-DI/7vbks1KTszLGNlaBzrNDBSX9//vcdkupFmCsXpSqfFj0HsUWLjceuMa5oWCwAGDIITF9tb0qJILTVOERGfA==
   dependencies:
     "@mdx-js/react" "^3.0.0"
     "@storybook/icons" "^2.0.2"
@@ -3282,10 +3282,10 @@
     react-dom "^18.0.0 || ^19.0.0"
     unplugin "^2.3.5"
 
-"@storybook/addon-links@11.0.5":
-  version "11.0.5"
-  resolved "https://registry.yarnpkg.com/@storybook/addon-links/-/addon-links-11.0.5.tgz#4aa122f3f6918988e99d72e6fd53858f826c8c5f"
-  integrity sha512-OElxm+oOnkjSVAsWQa7CFmp2DUe35S6tgebyCMryhq02OR9Vo/O4a8Oicj/GwH1Iva1x/yw8w1shd7Emgro++Q==
+"@storybook/addon-links@11.0.6":
+  version "11.0.6"
+  resolved "https://registry.yarnpkg.com/@storybook/addon-links/-/addon-links-11.0.6.tgz#89efb7d2eeb1b90d14cd2677f64e90f041148d01"
+  integrity sha512-U3OWj0oFOc+0zPYlQxv0aFYujPmGsJw2C7mQhorIKKDmlK8CZxDPWf5AWYRMwU0RFkYDhhjcQoKv6zBxA39cCQ==
 
 "@storybook/builder-vite@11.0.5", "@storybook/builder-vite@^11.0.1":
   version "11.0.5"
@@ -5201,10 +5201,10 @@ eslint-plugin-regexp@^3.1.1:
     regexp-ast-analysis "^0.7.1"
     scslre "^0.3.0"
 
-eslint-plugin-storybook@11.0.5:
-  version "11.0.5"
-  resolved "https://registry.yarnpkg.com/eslint-plugin-storybook/-/eslint-plugin-storybook-11.0.5.tgz#73a911a826986ed6e4d052db93683444827bb067"
-  integrity sha512-dm9O1+HyhO1x4dIjOs0xQq4WLXxUWam2SwISC/T6WlwldXJ6LrYj76XEfxraCS8nmgZA1f6C1tETOaG59I2UMA==
+eslint-plugin-storybook@11.0.6:
+  version "11.0.6"
+  resolved "https://registry.yarnpkg.com/eslint-plugin-storybook/-/eslint-plugin-storybook-11.0.6.tgz#be74ed8b2624b8099fdbc3e0ce445ef8e3ce2ae1"
+  integrity sha512-mgPlctHl1f6OFKp/QpeNfZRRlK+CSsfBeFDu+v3XlNF8IfR3VbvQ/NeZ6jO2hEGlbaNxm6h2tAK79qLlS5XLSA==
   dependencies:
     "@typescript-eslint/types" "^8.60.0"
     "@typescript-eslint/utils" "^8.60.0"
@@ -9299,10 +9299,10 @@ std-env@^4.2.0, std-env@^4.3.0:
   resolved "https://registry.yarnpkg.com/std-env/-/std-env-4.3.0.tgz#4e7231b61fd83219aa7f76f71fa8818b07e41321"
   integrity sha512-OtU/EgQ1kIm5KwqQpBC6ZEMXrZRui11w8zgfTWp8cdO9B8OaPsbA8bTHO2P+HNo1VlUTGMVBwPhydu6poeXiag==
 
-storybook@11.0.5:
-  version "11.0.5"
-  resolved "https://registry.yarnpkg.com/storybook/-/storybook-11.0.5.tgz#ea26701e3696452a1f94a666702c36212c4bad1d"
-  integrity sha512-Qiz/9POV4OBDEPXPVE7KgRVKThXiqRZPiJ8JNyZgYqoTDb/kaNWB5xfviUUqG3E4UoIXuE+fsAgq5qutDdH0xw==
+storybook@11.0.6:
+  version "11.0.6"
+  resolved "https://registry.yarnpkg.com/storybook/-/storybook-11.0.6.tgz#78b9a032c60b137eec434c5b4ee2a975ac49e54f"
+  integrity sha512-aJkDVeXiFmxhNFdlR7XpMg4wHycbTM8Pjn3DFK+s/e3Hh1Y6gj6XjYCNVSQj0SRsTabGAzJKFdrswvxe9uBMqA==
   dependencies:
     "@storybook/global" "^5.0.0"
     "@storybook/icons" "^2.0.2"
